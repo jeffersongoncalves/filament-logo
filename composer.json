@@ -17,8 +17,8 @@
         }
     ],
     "require": {
-        "php": "^8.2|^8.3",
-        "jeffersongoncalves/filament-plugin-core": "^3.0"
+        "php": "^8.3",
+        "jeffersongoncalves/filament-plugin-core": "^4.0"
     },
     "require-dev": {
         "larastan/larastan": "^3.0",
